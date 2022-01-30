@@ -94,6 +94,8 @@ This section is important because it outlines the concepts that you will later i
 
 The database contains a list of courses and players, and games that the players have played. Each course has the number of holes and the number of throws that a player is expected to throw to reach par. Players show a total number of games played and an average score for each course or None if the course has not been played.
 
+![Diagram](https://github.com/s-hiitola/Disc-golf-helper/blob/master/img/Disc%20Golf%20Helper.png)
+
 
 ## API uses
 <details>
