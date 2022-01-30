@@ -60,8 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
-
+:pencil2: The Disc Golf helper API is used to fetch data from a database of players, courses and past games on those courses. The API is intended to help in creating disc golf doubles pairs in a fair way automatically. The client should also calculate betting factors to see how equal the pairs created are.
 ---
 
 
@@ -89,8 +88,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
-
+:pencil2: The database contains a list of courses and players, and games that the players have played. Each course has the number of holes and the number of throws that a player is expected to throw to reach par. Players show a total number of games played and an average score for each course or None if the course has not been played.
 ---
 
 ## API uses
@@ -107,7 +105,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Our own client is supposed to use the API to produce pairs for disc golf doubles games. The API could also be used for a personal performance tracking application, or as a tool to keep track of a game between players.
 
 
 
@@ -126,11 +124,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
-
-
-:pencil2: *Write your text here*
-
+:pencil2: I found a collection RESTful APIs called SportRadar-APIs, made by SportRadar. For example, their SoccerV4 API outputs seasons, competitions, team and player data and real-time scores of ongoing games. There are also additional feeds providing information such as live standings of teams, league leaders, winning probabilities per match, lineups of teams, seasonal statistics, injured or missing players, and ball location data. SportRadars APIs are used by news organizations to make their coverage on sports events.
 ---
 
 
