@@ -124,7 +124,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-:pencil2: I found a collection RESTful APIs called SportRadar-APIs, made by SportRadar. For example, their SoccerV4 API outputs seasons, competitions, team and player data and real-time scores of ongoing games. There are also additional feeds providing information such as live standings of teams, league leaders, winning probabilities per match, lineups of teams, seasonal statistics, injured or missing players, and ball location data. SportRadars APIs are used by news organizations to make their coverage on sports events.
+:pencil2: I found a of collection RESTful APIs called SportRadar-APIs, made by SportRadar. For example, their SoccerV4 API outputs seasons, competitions, team and player data and real-time scores of ongoing games. There are also additional feeds providing information such as live standings of teams, league leaders, winning probabilities per match, lineups of teams, seasonal statistics, injured or missing players, and ball location data. 
+
+SportRadars APIs are used by news organizations to make their coverage on sports events easier.
 ---
 
 
